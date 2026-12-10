@@ -3,7 +3,7 @@
 - [lab_1_srtir](lab_1_srtir/lab_1_srtir.md)
 - [lab2](lab2/README.md)
 - [lab3](lab3/README.md)
-- [lab4](lab4/README.md)
+- [lab4](lab_4/README.md)
 ### лабараторна работа 1:
 - [lab_1_srtir](lab_1_srtir)
 - ### лабараторна работа 2:
@@ -11,7 +11,7 @@
 -  ### лабараторна работа 3:
 - [lab3](lab3)
 -  ### лабараторна работа 4:
-- [lab4](lab4)
+- [lab4](lab_4)
 
 ### Курсовая работа
 - [Курсовая работа](курсовая_работа/README.md)
